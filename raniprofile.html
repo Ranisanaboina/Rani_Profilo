@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sanaboina Rani — UI/UX Portfolio</title>
+  <meta name="description" content="Sanaboina Rani - B.Tech Final Year | UI/UX Portfolio" />
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent1:#6ee7b7;
+      --accent2:#60a5fa;
+      --muted: #98a0b3;
+      --glass: rgba(255,255,255,0.04);
+      font-family: 'Poppins', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071026 80%);color:#e6eef8;scroll-behavior:smooth;}
+    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px}
+    .card{width:100%;max-width:940px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));border-radius:20px;padding:32px;box-shadow:0 12px 32px rgba(2,6,23,0.7);backdrop-filter:blur(8px);display:grid;grid-template-columns:300px 1fr;gap:26px}
+
+    .avatar{display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px;border-radius:14px;background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(0,0,0,0.03));}
+    .photo{width:120px;height:120px;border-radius:16px;background:linear-gradient(135deg,var(--accent2),var(--accent1));display:flex;align-items:center;justify-content:center;font-size:48px;color:#04202a}
+    h1{margin:16px 0 6px;font-size:22px;letter-spacing:0.5px}
+    p.role{margin:0;color:var(--muted);font-size:15px}
+    .meta{margin-top:12px;font-size:14px;color:var(--muted);line-height:1.5}
+    .hobbies{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+    .hobby{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    .content{padding:10px}
+    .section{margin-bottom:24px}
+    .section h3{margin:0 0 10px;font-size:17px;color:var(--accent1)}
+    .bio{color:#dbeafe;line-height:1.7;font-size:15px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{padding:8px 12px;border-radius:999px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.04);font-weight:600;font-size:13px}
+
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{background:var(--glass);padding:14px 16px;border-radius:14px;border-left:3px solid var(--accent2);}
+    .project strong{color:var(--accent2);}
+
+    .actions{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;border:0;background:linear-gradient(90deg,var(--accent2),var(--accent1));color:#04202a;text-decoration:none;transition:transform 0.2s ease;}
+    .btn:hover{transform:scale(1.05)}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent2)}
+
+    footer{margin-top:24px;text-align:center}
+    footer a{color:var(--accent2);text-decoration:none;font-weight:600;}
+    footer a:hover{text-decoration:underline;}
+
+    @media (max-width:820px){
+      .card{grid-template-columns:1fr;}
+      .avatar{flex-direction:row;gap:14px;padding:14px}
+      .photo{width:84px;height:84px;font-size:30px}
+      h1{font-size:20px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="card" role="region" aria-label="Profile card for Sanaboina Rani">
+      <div class="avatar">
+        <div class="photo">👩‍🎓</div>
+        <div style="margin-top:8px">
+          <h1>Sanaboina Rani</h1>
+          <p class="role">🎓 B.Tech — Final Year, Computer Science &amp; Engineering</p>
+          <p class="meta">🏫 V.S.M. College of Engineering, Ramachandrapuram</p>
+          <div class="hobbies">
+            <span class="hobby">🧘‍♀️ Yoga</span>
+            <span class="hobby">🎬 Watching Movies</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="section">
+          <h3>💡 About Me</h3>
+          <p class="bio">Hello! I’m <strong>Sanaboina Rani</strong>, a passionate fresher pursuing my B.Tech in Computer Science &amp; Engineering. My goal is to craft user-friendly, visually appealing, and interactive digital experiences. I love blending creativity with technical skills to deliver engaging UI/UX designs that make users’ journeys simple and enjoyable. ✨</p>
+        </div>
+
+        <div class="section">
+          <h3>🧠 Skills</h3>
+          <div class="skills">
+            <span class="skill">🐍 Python</span>
+            <span class="skill">💻 HTML</span>
+            <span class="skill">🎨 CSS</span>
+            <span class="skill">🗄️ SQL</span>
+            <span class="skill">⚛️ React.js</span>
+            <span class="skill">🎯 UI/UX Design Principles</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>🚀 Projects</h3>
+          <div class="projects">
+            <div class="project">
+              <strong>🩺 Doctor-Patient Management System</strong>
+              <p>Developed using <em>React</em> and <em>Vite</em>, this healthcare dashboard enables CRUD operations, patient registration, and disease-specific recommendations. It ensures consistent navigation and data visualization for efficient healthcare management.</p>
+            </div>
+            <div class="project">
+              <strong>🎓 Student Management System</strong>
+              <p>Built with <em>XAMPP (PHP, MySQL)</em>, this project manages student data efficiently. It provides functionalities for student registration, records maintenance, and academic data analysis for administrative purposes.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>🌐 Portfolio & Links</h3>
+          <div class="actions">
+            <a class="btn" href="https://www.behance.net/yourusername" target="_blank" rel="noopener">Behance ✨</a>
+            <a class="btn ghost" href="https://yourname.github.io/your-repo/" target="_blank" rel="noopener">Live Site 🔗</a>
+          </div>
+        </div>
+
+        <footer>
+          <p>📎 Connect with me:</p>
+          <p>
+            <a href="https://www.linkedin.com/in/rani-sanaboina-7590a72a7/" target="_blank">🔗 LinkedIn</a> &nbsp; | &nbsp;
+            <a href="https://github.com/Ranisanaboina" target="_blank">💻 GitHub</a>
+          </p>
+          <small>© 2025 Sanaboina Rani | Designed with 💙 for UI/UX opportunities</small>
+        </footer>
+      </div>
+    </article>
+  </div>
+</body>
+</html>
